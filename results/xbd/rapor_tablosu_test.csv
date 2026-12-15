@@ -1,0 +1,4 @@
+model,Skor,Lok. F1,Hasar F1,Hasarsız,Az hasarlı,Ağır hasarlı,Yıkılmış,İkili hasar F1
+baseline,0.509,0.703,0.426,0.776,0.208,0.478,0.842,0.581
+siamese,0.713,0.823,0.667,0.917,0.423,0.726,0.853,0.775
+siamese_v2,0.754,0.82,0.726,0.944,0.506,0.76,0.862,0.829

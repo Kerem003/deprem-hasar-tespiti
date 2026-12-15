@@ -1,0 +1,4 @@
+Bölüm,Görüntü,Hasarlı içeren görüntü,Hasarlı piksel %
+train,404,404,3.67
+validation,44,44,3.2
+test,38,38,2.83

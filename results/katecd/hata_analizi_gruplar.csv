@@ -1,0 +1,10 @@
+model,grup,goruntu,f1
+Zero-shot Siamese + hist,küçük (<%2),19,0.17182678420633105
+Zero-shot Siamese + hist,orta (%2-5),13,0.3824149244438058
+Zero-shot Siamese + hist,büyük (>%5),6,0.2920148923429405
+Zero-shot Siamese v2 + hist,küçük (<%2),19,0.1041856277462983
+Zero-shot Siamese v2 + hist,orta (%2-5),13,0.28142675069452194
+Zero-shot Siamese v2 + hist,büyük (>%5),6,0.21394819002615814
+İnce ayarlı (Siamese v2 + KATE-CD),küçük (<%2),19,0.450183184593706
+İnce ayarlı (Siamese v2 + KATE-CD),orta (%2-5),13,0.624920356090154
+İnce ayarlı (Siamese v2 + KATE-CD),büyük (>%5),6,0.6488323872327407
